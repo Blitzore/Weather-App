@@ -1,0 +1,73 @@
+/* style.css */
+body {
+    background: linear-gradient(135deg, #00feba, #5b548a);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif; /* Pastikan punya font ini atau ganti Arial */
+    margin: 0;
+    color: #fff;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.2); /* Efek Kaca */
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+    font-size: 1rem;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    background: #fff;
+    color: #5b548a;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e0e0e0;
+}
+
+#weather-result img {
+    width: 100px; /* Perbesar Ikon */
+    margin: -10px 0;
+}
+
+#weather-result h2 {
+    font-size: 2rem;
+    margin: 10px 0;
+}
+
+#weather-result p {
+    font-size: 1.1rem;
+    margin: 5px 0;
+    text-transform: capitalize; /* Huruf depan otomatis besar */
+}
